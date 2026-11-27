@@ -1,0 +1,3332 @@
+{
+  "job": {
+    "id": "job_001",
+    "title": "Design Engineer",
+    "location": "Hybrid — Pasila, Helsinki",
+    "status": "open",
+    "opened_at": "2026-06-17T09:00:00.000Z",
+    "stages": [
+      "applied",
+      "in_review",
+      "interview",
+      "offer"
+    ],
+    "form_questions": [
+      {
+        "id": "q_motivation",
+        "label": "Why are you interested in this role?"
+      },
+      {
+        "id": "q_project",
+        "label": "Tell us about a project you are proud of."
+      },
+      {
+        "id": "q_salary",
+        "label": "What are your salary expectations?"
+      }
+    ],
+    "description": "We are looking for a Design Engineer to bridge product design and frontend development: owning interaction design details, building scalable React components, and integrating with backend APIs."
+  },
+  "candidates": [
+    {
+      "id": "cand_001",
+      "name": "Andrei Mattila",
+      "email": "andrei.mattila@hotmail.com",
+      "phone": "+358 40 9680682",
+      "stage": "applied",
+      "applied_at": "2026-08-02T02:11:47.057Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I enjoy owning features end to end and your posting emphasises exactly that kind of ownership."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I designed and coded my wedding website. Small, but every detail is mine."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "5 000 euros"
+        }
+      ]
+    },
+    {
+      "id": "cand_002",
+      "name": "Noora Koskinen",
+      "email": null,
+      "phone": "+358 40 8547024",
+      "stage": "applied",
+      "applied_at": "2026-07-14T14:13:24.135Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Looking for a role where design and engineering meet. This seems like exactly that."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A React component library used by four product teams. I owned API design, docs and versioning."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_003",
+      "name": "Iida Salo",
+      "email": "iida.salo@hotmail.com",
+      "phone": "0402009756",
+      "stage": "applied",
+      "applied_at": "2026-08-03T00:39:59.678Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "The tech stack matches my experience and Pasila is close to where I live."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I prototyped an AI-assisted form builder in a hackathon; it later shipped as a real feature."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "My current salary is 4300 and I expect a raise."
+        }
+      ]
+    },
+    {
+      "id": "cand_004",
+      "name": "Zofia Virtanen",
+      "email": "zofia.virtanen@iki.fi",
+      "phone": "+358 40 6375270",
+      "stage": "in_review",
+      "applied_at": "2026-06-20T01:50:13.741Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Interested."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I built an internal tool that our support team still uses daily, three years later."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "5 000 euros"
+        }
+      ]
+    },
+    {
+      "id": "cand_005",
+      "name": "Aada Niemi",
+      "email": "aada.niemi@outlook.com",
+      "phone": "+358 40 4652826",
+      "stage": "interview",
+      "applied_at": "2026-07-30T06:47:27.574Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Honestly, I am mostly interested in working with AI tooling in a real product context. The role description matched."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "My proudest work is an accessibility overhaul of a public sector service — WCAG AA across 60 views."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Around 55k per year"
+        }
+      ]
+    },
+    {
+      "id": "cand_006",
+      "name": "Laura Nowak",
+      "email": "laura.nowak@hotmail.com",
+      "phone": "0402976278",
+      "stage": "applied",
+      "applied_at": "2026-07-25T07:38:43.717Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": ""
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I rebuilt our design system from scratch, cutting new-feature UI work by roughly a third. The hard part was migration, not the components."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Around 55k per year"
+        }
+      ]
+    },
+    {
+      "id": "cand_007",
+      "name": "Ingrid Petrov",
+      "email": "ingrid.petrov@hotmail.com",
+      "phone": "0407067107",
+      "stage": "offer",
+      "applied_at": "2026-07-03T15:47:36.230Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "A former colleague recommended your team very highly."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "My proudest work is an accessibility overhaul of a public sector service — WCAG AA across 60 views."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "5 000 euros"
+        }
+      ]
+    },
+    {
+      "id": "cand_008",
+      "name": "Anton Järvinen",
+      "email": "anton.jarvinen@gmail.com",
+      "phone": "0403680473",
+      "stage": "applied",
+      "applied_at": "2026-06-26T12:37:48.362Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I want to work on a product with real users instead of agency projects."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I built an internal tool that our support team still uses daily, three years later."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": ""
+        }
+      ]
+    },
+    {
+      "id": "cand_009",
+      "name": "Anni Ahonen",
+      "email": "anni.ahonen@iki.fi",
+      "phone": "+358 40 8053933",
+      "stage": "applied",
+      "applied_at": "2026-08-05T06:22:00.412Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I enjoy owning features end to end and your posting emphasises exactly that kind of ownership."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I built an internal tool that our support team still uses daily, three years later."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4200-4800 depending on the total package"
+        }
+      ]
+    },
+    {
+      "id": "cand_010",
+      "name": "Roope Kinnunen",
+      "email": "roope.kinnunen@proton.me",
+      "phone": null,
+      "stage": "offer",
+      "applied_at": "2026-08-09T11:08:15.218Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "After five years of consulting I want to go deep on one product. Your component library work sounds like the right challenge — I have opinions about design tokens and I would love to put them to use somewhere they compound over time."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I built an internal tool that our support team still uses daily, three years later."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Around 55k per year"
+        }
+      ]
+    },
+    {
+      "id": "cand_011",
+      "name": "Joona Saarinen",
+      "email": "joona.saarinen@outlook.com",
+      "phone": "0408401342",
+      "stage": "in_review",
+      "applied_at": "2026-07-27T09:03:14.136Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": ""
+        },
+        {
+          "questionId": "q_project",
+          "answer": "Led the frontend of a booking platform rewrite from AngularJS to React. Shipped incrementally with zero downtime, which required a strangler-pattern setup I designed."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4500 €/month"
+        }
+      ]
+    },
+    {
+      "id": "cand_012",
+      "name": "Zofia Lehtonen",
+      "email": "zofia.lehtonen@gmail.com",
+      "phone": "+358 40 1724483",
+      "stage": "in_review",
+      "applied_at": "2026-06-19T03:46:27.395Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I have followed your company for a while and the mission of making recruitment more human really resonates with me."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A React component library used by four product teams. I owned API design, docs and versioning."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Around 55k per year"
+        }
+      ]
+    },
+    {
+      "id": "cand_013",
+      "name": "Väinö Kinnunen",
+      "email": "vaino.kinnunen@iki.fi",
+      "phone": "0406732447",
+      "stage": "applied",
+      "applied_at": "2026-06-28T06:20:04.722Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "After five years of consulting I want to go deep on one product. Your component library work sounds like the right challenge — I have opinions about design tokens and I would love to put them to use somewhere they compound over time."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A dashboard for a logistics client. 40+ screens, I did both the Figma work and the React implementation."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4.5k"
+        }
+      ]
+    },
+    {
+      "id": "cand_014",
+      "name": "Arttu Wang",
+      "email": "arttu.wang@gmail.com",
+      "phone": "+358 40 1053390",
+      "stage": "in_review",
+      "applied_at": "2026-08-14T08:13:01.049Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "The tech stack matches my experience and Pasila is close to where I live."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A dashboard for a logistics client. 40+ screens, I did both the Figma work and the React implementation."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "5 000 euros"
+        }
+      ]
+    },
+    {
+      "id": "cand_015",
+      "name": "Siiri Lehtonen",
+      "email": "siiri.lehtonen@hotmail.com",
+      "phone": "+358-41-3375908",
+      "stage": "applied",
+      "applied_at": "2026-06-23T14:27:20.551Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": ""
+        },
+        {
+          "questionId": "q_project",
+          "answer": "Led the frontend of a booking platform rewrite from AngularJS to React. Shipped incrementally with zero downtime, which required a strangler-pattern setup I designed."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "negotiable"
+        }
+      ]
+    },
+    {
+      "id": "cand_016",
+      "name": "Noora Koskinen",
+      "email": "noora.koskinen@proton.me",
+      "phone": "+358 40 1436517",
+      "stage": "applied",
+      "applied_at": "2026-07-13T21:28:02.796Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "After five years of consulting I want to go deep on one product. Your component library work sounds like the right challenge — I have opinions about design tokens and I would love to put them to use somewhere they compound over time."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I rebuilt our design system from scratch, cutting new-feature UI work by roughly a third. The hard part was migration, not the components."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4600€"
+        }
+      ]
+    },
+    {
+      "id": "cand_017",
+      "name": "Venla Koskinen",
+      "email": null,
+      "phone": null,
+      "stage": "applied",
+      "applied_at": "2026-08-11T07:07:39.713Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "A former colleague recommended your team very highly."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I prototyped an AI-assisted form builder in a hackathon; it later shipped as a real feature."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Around 55k per year"
+        }
+      ]
+    },
+    {
+      "id": "cand_018",
+      "name": "Linnea Jokinen",
+      "email": "linnea.jokinen@iki.fi",
+      "phone": "0408482405",
+      "stage": "interview",
+      "applied_at": "2026-07-19T12:45:40.870Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Looking for a role where design and engineering meet. This seems like exactly that."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I built an internal tool that our support team still uses daily, three years later."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4.5k"
+        }
+      ]
+    },
+    {
+      "id": "cand_019",
+      "name": "Otso Niemi",
+      "email": "otso.niemi@hotmail.com",
+      "phone": "0407221489",
+      "stage": "applied",
+      "applied_at": "2026-07-12T21:27:54.690Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Honestly, I am mostly interested in working with AI tooling in a real product context. The role description matched."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "See my portfolio."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4.5k"
+        }
+      ]
+    },
+    {
+      "id": "cand_020",
+      "name": "Igor Salonen",
+      "email": "igor.salonen@gmail.com",
+      "phone": "+358-44-5418021",
+      "stage": "applied",
+      "applied_at": "2026-07-07T12:38:27.586Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Interested."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "Led the frontend of a booking platform rewrite from AngularJS to React. Shipped incrementally with zero downtime, which required a strangler-pattern setup I designed."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4500 €/month"
+        }
+      ]
+    },
+    {
+      "id": "cand_021",
+      "name": "Jesse Lehtonen",
+      "email": "jesse.lehtonen@proton.me",
+      "phone": "0404030243",
+      "stage": "applied",
+      "applied_at": "2026-08-16T08:29:41.044Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "The tech stack matches my experience and Pasila is close to where I live."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I designed and coded my wedding website. Small, but every detail is mine."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Around 55k per year"
+        }
+      ]
+    },
+    {
+      "id": "cand_022",
+      "name": "Hanna Petrov",
+      "email": "hanna.petrov@proton.me",
+      "phone": "+358-47-5196504",
+      "stage": "in_review",
+      "applied_at": "2026-07-27T03:06:06.717Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Interested."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A React component library used by four product teams. I owned API design, docs and versioning."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_023",
+      "name": "Vilma Al-Amin",
+      "email": "vilma.al-amin@hotmail.com",
+      "phone": "0407472694",
+      "stage": "applied",
+      "applied_at": "2026-08-15T14:27:30.882Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I am relocating to Helsinki this autumn and searching for a product company with a strong design culture."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I rebuilt our design system from scratch, cutting new-feature UI work by roughly a third. The hard part was migration, not the components."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4200-4800 depending on the total package"
+        }
+      ]
+    },
+    {
+      "id": "cand_024",
+      "name": "Oliver Koskinen",
+      "email": "oliver.koskinen@hotmail.com",
+      "phone": "+358 40 6797752",
+      "stage": "applied",
+      "applied_at": "2026-08-12T07:20:01.016Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "A former colleague recommended your team very highly."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A React component library used by four product teams. I owned API design, docs and versioning."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_025",
+      "name": "Arttu Karjalainen",
+      "email": "arttu.karjalainen@proton.me",
+      "phone": "0404920410",
+      "stage": "applied",
+      "applied_at": "2026-07-24T12:24:15.103Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "A former colleague recommended your team very highly."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "My proudest work is an accessibility overhaul of a public sector service — WCAG AA across 60 views."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_026",
+      "name": "Minea Järvinen",
+      "email": "minea.jarvinen@gmail.com",
+      "phone": "+358 40 9262900",
+      "stage": "in_review",
+      "applied_at": "2026-07-22T09:54:55.789Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I have followed your company for a while and the mission of making recruitment more human really resonates with me."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I designed and coded my wedding website. Small, but every detail is mine."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4600€"
+        }
+      ]
+    },
+    {
+      "id": "cand_027",
+      "name": "Fatima Savolainen",
+      "email": "fatima.savolainen@iki.fi",
+      "phone": "0406856150",
+      "stage": "in_review",
+      "applied_at": "2026-08-16T19:32:37.676Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I have followed your company for a while and the mission of making recruitment more human really resonates with me."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A React component library used by four product teams. I owned API design, docs and versioning."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4200-4800 depending on the total package"
+        }
+      ]
+    },
+    {
+      "id": "cand_028",
+      "name": "Elias Heikkilä",
+      "email": "elias.heikkila@gmail.com",
+      "phone": "0402425888",
+      "stage": "applied",
+      "applied_at": "2026-07-21T16:10:41.275Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "After five years of consulting I want to go deep on one product. Your component library work sounds like the right challenge — I have opinions about design tokens and I would love to put them to use somewhere they compound over time."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A data-heavy admin interface where I introduced virtualised tables and cut load times from 6s to under 1s."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4200-4800 depending on the total package"
+        }
+      ]
+    },
+    {
+      "id": "cand_029",
+      "name": "Joona Johansson",
+      "email": "joona.johansson@iki.fi",
+      "phone": "0403961154",
+      "stage": "in_review",
+      "applied_at": "2026-07-07T00:05:14.166Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I want to work on a product with real users instead of agency projects."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I rebuilt our design system from scratch, cutting new-feature UI work by roughly a third. The hard part was migration, not the components."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_030",
+      "name": "Helmi Laitinen",
+      "email": "helmi.laitinen@gmail.com",
+      "phone": null,
+      "stage": "applied",
+      "applied_at": "2026-08-16T11:08:15.775Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Looking for a role where design and engineering meet. This seems like exactly that."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I prototyped an AI-assisted form builder in a hackathon; it later shipped as a real feature."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4500 €/month"
+        }
+      ]
+    },
+    {
+      "id": "cand_031",
+      "name": "Linnea Järvinen",
+      "email": "linnea.jarvinen@gmail.com",
+      "phone": null,
+      "stage": "applied",
+      "applied_at": "2026-08-03T04:19:57.580Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "A former colleague recommended your team very highly."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I prototyped an AI-assisted form builder in a hackathon; it later shipped as a real feature."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "negotiable"
+        }
+      ]
+    },
+    {
+      "id": "cand_032",
+      "name": "Yusuf Järvinen",
+      "email": "yusuf.jarvinen@gmail.com",
+      "phone": "+358 40 3420596",
+      "stage": "applied",
+      "applied_at": "2026-08-02T06:00:29.904Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I am relocating to Helsinki this autumn and searching for a product company with a strong design culture."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I built an internal tool that our support team still uses daily, three years later."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "5 000 euros"
+        }
+      ]
+    },
+    {
+      "id": "cand_033",
+      "name": "Mikko Koskinen",
+      "email": null,
+      "phone": "0407871350",
+      "stage": "in_review",
+      "applied_at": "2026-07-26T07:00:44.270Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "A former colleague recommended your team very highly."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A React component library used by four product teams. I owned API design, docs and versioning."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4200-4800 depending on the total package"
+        }
+      ]
+    },
+    {
+      "id": "cand_034",
+      "name": "Pihla Hämäläinen",
+      "email": "pihla.hamalainen@outlook.com",
+      "phone": "+358 40 8285694",
+      "stage": "applied",
+      "applied_at": "2026-06-21T11:51:24.600Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I want to work on a product with real users instead of agency projects."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A dashboard for a logistics client. 40+ screens, I did both the Figma work and the React implementation."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4200-4800 depending on the total package"
+        }
+      ]
+    },
+    {
+      "id": "cand_035",
+      "name": "Anni Jokinen",
+      "email": "anni.jokinen@proton.me",
+      "phone": "+358 40 1274707",
+      "stage": "in_review",
+      "applied_at": "2026-08-08T00:54:31.241Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "After five years of consulting I want to go deep on one product. Your component library work sounds like the right challenge — I have opinions about design tokens and I would love to put them to use somewhere they compound over time."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A data-heavy admin interface where I introduced virtualised tables and cut load times from 6s to under 1s."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_036",
+      "name": "Mikko Salo",
+      "email": "mikko.salo@hotmail.com",
+      "phone": "0403955679",
+      "stage": "in_review",
+      "applied_at": "2026-07-31T02:10:47.496Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Looking for a role where design and engineering meet. This seems like exactly that."
+        },
+        {
+          "questionId": "q_project",
+          "answer": ""
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "5 000 euros"
+        }
+      ]
+    },
+    {
+      "id": "cand_037",
+      "name": "Aleksi Karjalainen",
+      "email": "aleksi.karjalainen@outlook.com",
+      "phone": "+358-49-9979966",
+      "stage": "in_review",
+      "applied_at": "2026-07-03T22:10:18.996Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I want to work on a product with real users instead of agency projects."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I prototyped an AI-assisted form builder in a hackathon; it later shipped as a real feature."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "My current salary is 4300 and I expect a raise."
+        }
+      ]
+    },
+    {
+      "id": "cand_038",
+      "name": "Samuel Mattila",
+      "email": "samuel.mattila@proton.me",
+      "phone": "+358 40 3609399",
+      "stage": "applied",
+      "applied_at": "2026-07-16T02:43:13.875Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "The tech stack matches my experience and Pasila is close to where I live."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I built an internal tool that our support team still uses daily, three years later."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "My current salary is 4300 and I expect a raise."
+        }
+      ]
+    },
+    {
+      "id": "cand_039",
+      "name": "Ville Mäkinen",
+      "email": "ville.makinen@gmail.com",
+      "phone": "0405239729",
+      "stage": "applied",
+      "applied_at": "2026-07-30T06:57:26.268Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I have followed your company for a while and the mission of making recruitment more human really resonates with me."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A React component library used by four product teams. I owned API design, docs and versioning."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4200-4800 depending on the total package"
+        }
+      ]
+    },
+    {
+      "id": "cand_040",
+      "name": "Jesse Niemi",
+      "email": "jesse.niemi@proton.me",
+      "phone": "+358-41-6101436",
+      "stage": "applied",
+      "applied_at": "2026-08-03T02:33:17.882Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": ""
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I built an internal tool that our support team still uses daily, three years later."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": ""
+        }
+      ]
+    },
+    {
+      "id": "cand_041",
+      "name": "Aada Mäkinen",
+      "email": "aada.makinen@proton.me",
+      "phone": "0402985644",
+      "stage": "applied",
+      "applied_at": "2026-06-21T17:50:40.838Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Interested."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I built an internal tool that our support team still uses daily, three years later."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4.5k"
+        }
+      ]
+    },
+    {
+      "id": "cand_042",
+      "name": "Otso Turunen",
+      "email": "otso.turunen@outlook.com",
+      "phone": "+358 40 5226485",
+      "stage": "interview",
+      "applied_at": "2026-06-29T03:02:29.080Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I am relocating to Helsinki this autumn and searching for a product company with a strong design culture."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "My proudest work is an accessibility overhaul of a public sector service — WCAG AA across 60 views."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "5 000 euros"
+        }
+      ]
+    },
+    {
+      "id": "cand_043",
+      "name": "Priya Korhonen",
+      "email": "priya.korhonen@gmail.com",
+      "phone": "+358 40 9911708",
+      "stage": "applied",
+      "applied_at": "2026-07-21T08:42:20.356Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I enjoy owning features end to end and your posting emphasises exactly that kind of ownership."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I designed and coded my wedding website. Small, but every detail is mine."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "negotiable"
+        }
+      ]
+    },
+    {
+      "id": "cand_044",
+      "name": "Yusuf Tuominen",
+      "email": "yusuf.tuominen@proton.me",
+      "phone": "0402913404",
+      "stage": "applied",
+      "applied_at": "2026-07-30T12:47:55.483Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Honestly, I am mostly interested in working with AI tooling in a real product context. The role description matched."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A dashboard for a logistics client. 40+ screens, I did both the Figma work and the React implementation."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "60 000 EUR annually"
+        }
+      ]
+    },
+    {
+      "id": "cand_045",
+      "name": "Sara Lahtinen",
+      "email": "sara.lahtinen@gmail.com",
+      "phone": "+358-44-3402550",
+      "stage": "applied",
+      "applied_at": "2026-07-22T07:35:58.657Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Honestly, I am mostly interested in working with AI tooling in a real product context. The role description matched."
+        },
+        {
+          "questionId": "q_project",
+          "answer": ""
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Around 55k per year"
+        }
+      ]
+    },
+    {
+      "id": "cand_046",
+      "name": "Ville Saarinen",
+      "email": "ville.saarinen@gmail.com",
+      "phone": "+358-42-9034864",
+      "stage": "applied",
+      "applied_at": "2026-07-06T21:43:05.672Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I want to work on a product with real users instead of agency projects."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "See my portfolio."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4600€"
+        }
+      ]
+    },
+    {
+      "id": "cand_047",
+      "name": "Mikko Khan",
+      "email": "mikko.khan@proton.me",
+      "phone": "+358-42-4804786",
+      "stage": "interview",
+      "applied_at": "2026-07-16T21:24:48.483Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I am relocating to Helsinki this autumn and searching for a product company with a strong design culture."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "Led the frontend of a booking platform rewrite from AngularJS to React. Shipped incrementally with zero downtime, which required a strangler-pattern setup I designed."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "5 000 euros"
+        }
+      ]
+    },
+    {
+      "id": "cand_048",
+      "name": "Siiri Khan",
+      "email": "siiri.khan@proton.me",
+      "phone": "0404622203",
+      "stage": "applied",
+      "applied_at": "2026-08-17T22:50:18.671Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I enjoy owning features end to end and your posting emphasises exactly that kind of ownership."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I built an internal tool that our support team still uses daily, three years later."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "My current salary is 4300 and I expect a raise."
+        }
+      ]
+    },
+    {
+      "id": "cand_049",
+      "name": "Aino Turunen",
+      "email": "aino.turunen@hotmail.com",
+      "phone": "0408143636",
+      "stage": "in_review",
+      "applied_at": "2026-07-31T13:40:14.718Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I have followed your company for a while and the mission of making recruitment more human really resonates with me."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I designed and coded my wedding website. Small, but every detail is mine."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4600€"
+        }
+      ]
+    },
+    {
+      "id": "cand_050",
+      "name": "Katja Hämäläinen",
+      "email": "katja.hamalainen@proton.me",
+      "phone": "+358 40 2625865",
+      "stage": "in_review",
+      "applied_at": "2026-06-30T02:38:47.166Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Interested."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "Led the frontend of a booking platform rewrite from AngularJS to React. Shipped incrementally with zero downtime, which required a strangler-pattern setup I designed."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_051",
+      "name": "Matias Kinnunen",
+      "email": "matias.kinnunen@iki.fi",
+      "phone": "0407583181",
+      "stage": "interview",
+      "applied_at": "2026-06-26T13:40:21.234Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "After five years of consulting I want to go deep on one product. Your component library work sounds like the right challenge — I have opinions about design tokens and I would love to put them to use somewhere they compound over time."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "See my portfolio."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Around 55k per year"
+        }
+      ]
+    },
+    {
+      "id": "cand_052",
+      "name": "Daniel Laitinen",
+      "email": "daniel.laitinen@iki.fi",
+      "phone": "+358 40 3593826",
+      "stage": "offer",
+      "applied_at": "2026-07-12T18:07:15.560Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Honestly, I am mostly interested in working with AI tooling in a real product context. The role description matched."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I rebuilt our design system from scratch, cutting new-feature UI work by roughly a third. The hard part was migration, not the components."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "60 000 EUR annually"
+        }
+      ]
+    },
+    {
+      "id": "cand_053",
+      "name": "Daniel Khan",
+      "email": "daniel.khan@proton.me",
+      "phone": "+358 40 9960388",
+      "stage": "in_review",
+      "applied_at": "2026-07-07T13:38:36.687Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "A former colleague recommended your team very highly."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "See my portfolio."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4200-4800 depending on the total package"
+        }
+      ]
+    },
+    {
+      "id": "cand_054",
+      "name": "Väinö Salonen",
+      "email": "vaino.salonen@gmail.com",
+      "phone": null,
+      "stage": "applied",
+      "applied_at": "2026-08-06T09:21:00.865Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "After five years of consulting I want to go deep on one product. Your component library work sounds like the right challenge — I have opinions about design tokens and I would love to put them to use somewhere they compound over time."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "Led the frontend of a booking platform rewrite from AngularJS to React. Shipped incrementally with zero downtime, which required a strangler-pattern setup I designed."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "My current salary is 4300 and I expect a raise."
+        }
+      ]
+    },
+    {
+      "id": "cand_055",
+      "name": "Anton Jokinen",
+      "email": "anton.jokinen@proton.me",
+      "phone": "+358 40 7232334",
+      "stage": "applied",
+      "applied_at": "2026-06-20T04:49:38.515Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I enjoy owning features end to end and your posting emphasises exactly that kind of ownership."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "See my portfolio."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": ""
+        }
+      ]
+    },
+    {
+      "id": "cand_056",
+      "name": "Anton Hämäläinen",
+      "email": "anton.hamalainen@hotmail.com",
+      "phone": "+358-43-8063579",
+      "stage": "in_review",
+      "applied_at": "2026-08-13T13:30:09.652Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Interested."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A React component library used by four product teams. I owned API design, docs and versioning."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4600€"
+        }
+      ]
+    },
+    {
+      "id": "cand_057",
+      "name": "Sara Mäkinen",
+      "email": "sara.makinen@outlook.com",
+      "phone": "+358-43-9310613",
+      "stage": "applied",
+      "applied_at": "2026-07-09T03:15:07.204Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Looking for a role where design and engineering meet. This seems like exactly that."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I designed and coded my wedding website. Small, but every detail is mine."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": ""
+        }
+      ]
+    },
+    {
+      "id": "cand_058",
+      "name": "Emma Korhonen",
+      "email": "emma.korhonen@proton.me",
+      "phone": "0402463852",
+      "stage": "applied",
+      "applied_at": "2026-06-28T22:00:08.905Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "The tech stack matches my experience and Pasila is close to where I live."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A React component library used by four product teams. I owned API design, docs and versioning."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "5 000 euros"
+        }
+      ]
+    },
+    {
+      "id": "cand_059",
+      "name": "Jesse Jokinen",
+      "email": "jesse.jokinen@outlook.com",
+      "phone": "+358-46-5821566",
+      "stage": "applied",
+      "applied_at": "2026-06-18T22:39:09.672Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I want to work on a product with real users instead of agency projects."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I prototyped an AI-assisted form builder in a hackathon; it later shipped as a real feature."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "My current salary is 4300 and I expect a raise."
+        }
+      ]
+    },
+    {
+      "id": "cand_060",
+      "name": "Kasper Ahonen",
+      "email": "kasper.ahonen@iki.fi",
+      "phone": "0408638846",
+      "stage": "applied",
+      "applied_at": "2026-07-01T06:17:05.409Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": ""
+        },
+        {
+          "questionId": "q_project",
+          "answer": ""
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "60 000 EUR annually"
+        }
+      ]
+    },
+    {
+      "id": "cand_061",
+      "name": "Anton Ahonen",
+      "email": "anton.ahonen@iki.fi",
+      "phone": "+358-42-5553024",
+      "stage": "interview",
+      "applied_at": "2026-08-11T13:22:10.268Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "After five years of consulting I want to go deep on one product. Your component library work sounds like the right challenge — I have opinions about design tokens and I would love to put them to use somewhere they compound over time."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A dashboard for a logistics client. 40+ screens, I did both the Figma work and the React implementation."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "5 000 euros"
+        }
+      ]
+    },
+    {
+      "id": "cand_062",
+      "name": "Minea Laitinen",
+      "email": "minea.laitinen@proton.me",
+      "phone": "0408764223",
+      "stage": "interview",
+      "applied_at": "2026-07-06T02:16:49.061Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I want to work on a product with real users instead of agency projects."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I prototyped an AI-assisted form builder in a hackathon; it later shipped as a real feature."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Around 55k per year"
+        }
+      ]
+    },
+    {
+      "id": "cand_063",
+      "name": "Ville Karjalainen",
+      "email": "ville.karjalainen@gmail.com",
+      "phone": "+358 40 6287962",
+      "stage": "interview",
+      "applied_at": "2026-07-14T17:51:39.370Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I am relocating to Helsinki this autumn and searching for a product company with a strong design culture."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "My proudest work is an accessibility overhaul of a public sector service — WCAG AA across 60 views."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Around 55k per year"
+        }
+      ]
+    },
+    {
+      "id": "cand_064",
+      "name": "Jesse Heinonen",
+      "email": "jesse.heinonen@gmail.com",
+      "phone": "+358-40-1598617",
+      "stage": "applied",
+      "applied_at": "2026-06-27T01:51:29.702Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "The tech stack matches my experience and Pasila is close to where I live."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A dashboard for a logistics client. 40+ screens, I did both the Figma work and the React implementation."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Around 55k per year"
+        }
+      ]
+    },
+    {
+      "id": "cand_065",
+      "name": "Zofia Khan",
+      "email": "zofia.khan@iki.fi",
+      "phone": "+358 40 3353031",
+      "stage": "applied",
+      "applied_at": "2026-06-26T01:25:49.652Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Honestly, I am mostly interested in working with AI tooling in a real product context. The role description matched."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A React component library used by four product teams. I owned API design, docs and versioning."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4200-4800 depending on the total package"
+        }
+      ]
+    },
+    {
+      "id": "cand_066",
+      "name": "Leo Jokinen",
+      "email": "leo.jokinen@hotmail.com",
+      "phone": "+358-41-7364670",
+      "stage": "applied",
+      "applied_at": "2026-07-31T21:25:11.374Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I enjoy owning features end to end and your posting emphasises exactly that kind of ownership."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A dashboard for a logistics client. 40+ screens, I did both the Figma work and the React implementation."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_067",
+      "name": "Minea Salminen",
+      "email": "minea.salminen@iki.fi",
+      "phone": null,
+      "stage": "applied",
+      "applied_at": "2026-06-25T17:14:06.916Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Honestly, I am mostly interested in working with AI tooling in a real product context. The role description matched."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "My proudest work is an accessibility overhaul of a public sector service — WCAG AA across 60 views."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "60 000 EUR annually"
+        }
+      ]
+    },
+    {
+      "id": "cand_068",
+      "name": "Emma Turunen",
+      "email": "emma.turunen@gmail.com",
+      "phone": "+358 40 6624892",
+      "stage": "applied",
+      "applied_at": "2026-07-22T11:07:21.687Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "The tech stack matches my experience and Pasila is close to where I live."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "See my portfolio."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4500 €/month"
+        }
+      ]
+    },
+    {
+      "id": "cand_069",
+      "name": "Yusuf Ahonen",
+      "email": "yusuf.ahonen@outlook.com",
+      "phone": "+358 40 3563505",
+      "stage": "in_review",
+      "applied_at": "2026-07-10T16:38:52.410Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "A former colleague recommended your team very highly."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "Led the frontend of a booking platform rewrite from AngularJS to React. Shipped incrementally with zero downtime, which required a strangler-pattern setup I designed."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_070",
+      "name": "Oliver Koskinen",
+      "email": "oliver.koskinen@outlook.com",
+      "phone": "+358-46-5288944",
+      "stage": "in_review",
+      "applied_at": "2026-08-04T13:29:39.447Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I enjoy owning features end to end and your posting emphasises exactly that kind of ownership."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I built an internal tool that our support team still uses daily, three years later."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": ""
+        }
+      ]
+    },
+    {
+      "id": "cand_071",
+      "name": "Sofia Järvinen",
+      "email": "sofia.jarvinen@hotmail.com",
+      "phone": "+358 40 8641081",
+      "stage": "in_review",
+      "applied_at": "2026-08-09T22:52:08.078Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I am relocating to Helsinki this autumn and searching for a product company with a strong design culture."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A dashboard for a logistics client. 40+ screens, I did both the Figma work and the React implementation."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Around 55k per year"
+        }
+      ]
+    },
+    {
+      "id": "cand_072",
+      "name": "Marta Hämäläinen",
+      "email": "marta.hamalainen@outlook.com",
+      "phone": "+358 40 6439669",
+      "stage": "applied",
+      "applied_at": "2026-06-23T21:33:25.308Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I have followed your company for a while and the mission of making recruitment more human really resonates with me."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A data-heavy admin interface where I introduced virtualised tables and cut load times from 6s to under 1s."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4500 €/month"
+        }
+      ]
+    },
+    {
+      "id": "cand_073",
+      "name": "Siiri Lehtonen",
+      "email": "siiri.lehtonen@iki.fi",
+      "phone": null,
+      "stage": "applied",
+      "applied_at": "2026-07-25T00:21:14.642Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I enjoy owning features end to end and your posting emphasises exactly that kind of ownership."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A dashboard for a logistics client. 40+ screens, I did both the Figma work and the React implementation."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "My current salary is 4300 and I expect a raise."
+        }
+      ]
+    },
+    {
+      "id": "cand_074",
+      "name": "Ingrid Tuominen",
+      "email": null,
+      "phone": null,
+      "stage": "applied",
+      "applied_at": "2026-07-14T13:48:21.575Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I am relocating to Helsinki this autumn and searching for a product company with a strong design culture."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A data-heavy admin interface where I introduced virtualised tables and cut load times from 6s to under 1s."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "5 000 euros"
+        }
+      ]
+    },
+    {
+      "id": "cand_075",
+      "name": "Andrei Jokinen",
+      "email": "andrei.jokinen@hotmail.com",
+      "phone": null,
+      "stage": "interview",
+      "applied_at": "2026-08-08T00:23:40.437Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "A former colleague recommended your team very highly."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "My proudest work is an accessibility overhaul of a public sector service — WCAG AA across 60 views."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "5 000 euros"
+        }
+      ]
+    },
+    {
+      "id": "cand_076",
+      "name": "Linnea Savolainen",
+      "email": "linnea.savolainen@gmail.com",
+      "phone": "+358-44-4313068",
+      "stage": "in_review",
+      "applied_at": "2026-07-15T14:08:51.519Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": ""
+        },
+        {
+          "questionId": "q_project",
+          "answer": ""
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "negotiable"
+        }
+      ]
+    },
+    {
+      "id": "cand_077",
+      "name": "Aada Al-Amin",
+      "email": "aada.al-amin@iki.fi",
+      "phone": "+358 40 5056109",
+      "stage": "in_review",
+      "applied_at": "2026-06-24T22:36:57.114Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I am relocating to Helsinki this autumn and searching for a product company with a strong design culture."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I prototyped an AI-assisted form builder in a hackathon; it later shipped as a real feature."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4600€"
+        }
+      ]
+    },
+    {
+      "id": "cand_078",
+      "name": "Väinö Saarinen",
+      "email": "vaino.saarinen@hotmail.com",
+      "phone": null,
+      "stage": "in_review",
+      "applied_at": "2026-08-02T11:12:08.533Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Honestly, I am mostly interested in working with AI tooling in a real product context. The role description matched."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A data-heavy admin interface where I introduced virtualised tables and cut load times from 6s to under 1s."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_079",
+      "name": "Eetu Petrov",
+      "email": "eetu.petrov@proton.me",
+      "phone": "0401012374",
+      "stage": "applied",
+      "applied_at": "2026-07-19T23:14:19.159Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I am relocating to Helsinki this autumn and searching for a product company with a strong design culture."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "My proudest work is an accessibility overhaul of a public sector service — WCAG AA across 60 views."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4500 €/month"
+        }
+      ]
+    },
+    {
+      "id": "cand_080",
+      "name": "Linnea Kinnunen",
+      "email": "linnea.kinnunen@iki.fi",
+      "phone": "+358-41-6775056",
+      "stage": "offer",
+      "applied_at": "2026-08-09T16:25:48.456Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "After five years of consulting I want to go deep on one product. Your component library work sounds like the right challenge — I have opinions about design tokens and I would love to put them to use somewhere they compound over time."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I rebuilt our design system from scratch, cutting new-feature UI work by roughly a third. The hard part was migration, not the components."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4600€"
+        }
+      ]
+    },
+    {
+      "id": "cand_081",
+      "name": "Kasper Al-Amin",
+      "email": "kasper.al-amin@hotmail.com",
+      "phone": null,
+      "stage": "applied",
+      "applied_at": "2026-08-07T07:27:40.019Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I have followed your company for a while and the mission of making recruitment more human really resonates with me."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I prototyped an AI-assisted form builder in a hackathon; it later shipped as a real feature."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "My current salary is 4300 and I expect a raise."
+        }
+      ]
+    },
+    {
+      "id": "cand_082",
+      "name": "Noora Nowak",
+      "email": "noora.nowak@outlook.com",
+      "phone": "0402773500",
+      "stage": "applied",
+      "applied_at": "2026-07-08T16:42:39.600Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I enjoy owning features end to end and your posting emphasises exactly that kind of ownership."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "See my portfolio."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "60 000 EUR annually"
+        }
+      ]
+    },
+    {
+      "id": "cand_083",
+      "name": "Andrei Korhonen",
+      "email": "andrei.korhonen@outlook.com",
+      "phone": "+358 40 4954010",
+      "stage": "applied",
+      "applied_at": "2026-07-06T18:25:55.679Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Looking for a role where design and engineering meet. This seems like exactly that."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A dashboard for a logistics client. 40+ screens, I did both the Figma work and the React implementation."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_084",
+      "name": "Julia Laine",
+      "email": null,
+      "phone": "0402903681",
+      "stage": "in_review",
+      "applied_at": "2026-07-20T06:44:22.325Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I want to work on a product with real users instead of agency projects."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A React component library used by four product teams. I owned API design, docs and versioning."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "My current salary is 4300 and I expect a raise."
+        }
+      ]
+    },
+    {
+      "id": "cand_085",
+      "name": "Lauri Hämäläinen",
+      "email": "lauri.hamalainen@hotmail.com",
+      "phone": "+358 40 1632081",
+      "stage": "in_review",
+      "applied_at": "2026-07-19T09:42:42.575Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I enjoy owning features end to end and your posting emphasises exactly that kind of ownership."
+        },
+        {
+          "questionId": "q_project",
+          "answer": ""
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4.5k"
+        }
+      ]
+    },
+    {
+      "id": "cand_086",
+      "name": "Venla Salminen",
+      "email": "venla.salminen@gmail.com",
+      "phone": "0403125705",
+      "stage": "in_review",
+      "applied_at": "2026-07-30T18:10:58.402Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Interested."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A data-heavy admin interface where I introduced virtualised tables and cut load times from 6s to under 1s."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "60 000 EUR annually"
+        }
+      ]
+    },
+    {
+      "id": "cand_087",
+      "name": "Julia Lahtinen",
+      "email": "julia.lahtinen@hotmail.com",
+      "phone": "+358 40 6204503",
+      "stage": "interview",
+      "applied_at": "2026-07-30T00:43:05.217Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I want to work on a product with real users instead of agency projects."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A data-heavy admin interface where I introduced virtualised tables and cut load times from 6s to under 1s."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4.5k"
+        }
+      ]
+    },
+    {
+      "id": "cand_088",
+      "name": "Aleksi Al-Amin",
+      "email": "aleksi.al-amin@proton.me",
+      "phone": "0406872452",
+      "stage": "applied",
+      "applied_at": "2026-07-29T16:20:32.588Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "A former colleague recommended your team very highly."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "My proudest work is an accessibility overhaul of a public sector service — WCAG AA across 60 views."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Around 55k per year"
+        }
+      ]
+    },
+    {
+      "id": "cand_089",
+      "name": "Oliver Nowak",
+      "email": "oliver.nowak@iki.fi",
+      "phone": null,
+      "stage": "applied",
+      "applied_at": "2026-06-22T19:45:26.400Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I want to work on a product with real users instead of agency projects."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I prototyped an AI-assisted form builder in a hackathon; it later shipped as a real feature."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4200-4800 depending on the total package"
+        }
+      ]
+    },
+    {
+      "id": "cand_090",
+      "name": "Onni Petrov",
+      "email": null,
+      "phone": "+358 40 4818129",
+      "stage": "applied",
+      "applied_at": "2026-07-10T03:40:48.634Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "After five years of consulting I want to go deep on one product. Your component library work sounds like the right challenge — I have opinions about design tokens and I would love to put them to use somewhere they compound over time."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "See my portfolio."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4200-4800 depending on the total package"
+        }
+      ]
+    },
+    {
+      "id": "cand_091",
+      "name": "Emma Niemi",
+      "email": "emma.niemi@hotmail.com",
+      "phone": "+358 40 7044334",
+      "stage": "applied",
+      "applied_at": "2026-06-21T19:10:55.201Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "A former colleague recommended your team very highly."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A dashboard for a logistics client. 40+ screens, I did both the Figma work and the React implementation."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "60 000 EUR annually"
+        }
+      ]
+    },
+    {
+      "id": "cand_092",
+      "name": "Iida Heikkilä",
+      "email": "iida.heikkila@hotmail.com",
+      "phone": "+358-49-5977892",
+      "stage": "applied",
+      "applied_at": "2026-06-18T16:30:31.198Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I am relocating to Helsinki this autumn and searching for a product company with a strong design culture."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I rebuilt our design system from scratch, cutting new-feature UI work by roughly a third. The hard part was migration, not the components."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4200-4800 depending on the total package"
+        }
+      ]
+    },
+    {
+      "id": "cand_093",
+      "name": "Emma Laine",
+      "email": "emma.laine@gmail.com",
+      "phone": "+358 40 4303585",
+      "stage": "applied",
+      "applied_at": "2026-08-03T14:29:07.591Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I enjoy owning features end to end and your posting emphasises exactly that kind of ownership."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I built an internal tool that our support team still uses daily, three years later."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4600€"
+        }
+      ]
+    },
+    {
+      "id": "cand_094",
+      "name": "Niko Salo",
+      "email": "niko.salo@hotmail.com",
+      "phone": "+358 40 5426551",
+      "stage": "in_review",
+      "applied_at": "2026-08-08T22:46:07.535Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I have followed your company for a while and the mission of making recruitment more human really resonates with me."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A dashboard for a logistics client. 40+ screens, I did both the Figma work and the React implementation."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": ""
+        }
+      ]
+    },
+    {
+      "id": "cand_095",
+      "name": "Hanna Ivanov",
+      "email": "hanna.ivanov@iki.fi",
+      "phone": "0401376426",
+      "stage": "interview",
+      "applied_at": "2026-07-17T10:54:05.040Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I am relocating to Helsinki this autumn and searching for a product company with a strong design culture."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "See my portfolio."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "60 000 EUR annually"
+        }
+      ]
+    },
+    {
+      "id": "cand_096",
+      "name": "Daniel Sharma",
+      "email": "daniel.sharma@outlook.com",
+      "phone": "+358-45-7622110",
+      "stage": "applied",
+      "applied_at": "2026-08-16T18:53:55.048Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I am relocating to Helsinki this autumn and searching for a product company with a strong design culture."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I built an internal tool that our support team still uses daily, three years later."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": ""
+        }
+      ]
+    },
+    {
+      "id": "cand_097",
+      "name": "Laura Johansson",
+      "email": "laura.johansson@gmail.com",
+      "phone": "0404278945",
+      "stage": "applied",
+      "applied_at": "2026-07-01T23:55:56.270Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Looking for a role where design and engineering meet. This seems like exactly that."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "Led the frontend of a booking platform rewrite from AngularJS to React. Shipped incrementally with zero downtime, which required a strangler-pattern setup I designed."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4200-4800 depending on the total package"
+        }
+      ]
+    },
+    {
+      "id": "cand_098",
+      "name": "Noora Rantanen",
+      "email": "noora.rantanen@gmail.com",
+      "phone": "+358-42-6305276",
+      "stage": "in_review",
+      "applied_at": "2026-06-22T06:23:30.920Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "After five years of consulting I want to go deep on one product. Your component library work sounds like the right challenge — I have opinions about design tokens and I would love to put them to use somewhere they compound over time."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I prototyped an AI-assisted form builder in a hackathon; it later shipped as a real feature."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "60 000 EUR annually"
+        }
+      ]
+    },
+    {
+      "id": "cand_099",
+      "name": "Arttu Mattila",
+      "email": "arttu.mattila@hotmail.com",
+      "phone": "+358-49-6199400",
+      "stage": "applied",
+      "applied_at": "2026-08-05T14:25:31.478Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Honestly, I am mostly interested in working with AI tooling in a real product context. The role description matched."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A data-heavy admin interface where I introduced virtualised tables and cut load times from 6s to under 1s."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "5 000 euros"
+        }
+      ]
+    },
+    {
+      "id": "cand_100",
+      "name": "Lauri Sharma",
+      "email": "lauri.sharma@outlook.com",
+      "phone": "+358-41-9274075",
+      "stage": "applied",
+      "applied_at": "2026-07-24T08:57:26.570Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "After five years of consulting I want to go deep on one product. Your component library work sounds like the right challenge — I have opinions about design tokens and I would love to put them to use somewhere they compound over time."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "See my portfolio."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "negotiable"
+        }
+      ]
+    },
+    {
+      "id": "cand_101",
+      "name": "Marek Turunen",
+      "email": "marek.turunen@hotmail.com",
+      "phone": "+358 40 9456511",
+      "stage": "in_review",
+      "applied_at": "2026-06-25T04:46:41.875Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I am relocating to Helsinki this autumn and searching for a product company with a strong design culture."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "My proudest work is an accessibility overhaul of a public sector service — WCAG AA across 60 views."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4600€"
+        }
+      ]
+    },
+    {
+      "id": "cand_102",
+      "name": "Igor Hämäläinen",
+      "email": "igor.hamalainen@outlook.com",
+      "phone": "0404221900",
+      "stage": "applied",
+      "applied_at": "2026-08-01T18:13:18.411Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "A former colleague recommended your team very highly."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I built an internal tool that our support team still uses daily, three years later."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "60 000 EUR annually"
+        }
+      ]
+    },
+    {
+      "id": "cand_103",
+      "name": "Aada Al-Amin",
+      "email": "aada.al-amin@proton.me",
+      "phone": null,
+      "stage": "applied",
+      "applied_at": "2026-07-22T23:30:37.948Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I have followed your company for a while and the mission of making recruitment more human really resonates with me."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I prototyped an AI-assisted form builder in a hackathon; it later shipped as a real feature."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4600€"
+        }
+      ]
+    },
+    {
+      "id": "cand_104",
+      "name": "Petteri Jokinen",
+      "email": "petteri.jokinen@outlook.com",
+      "phone": "+358 40 1254252",
+      "stage": "applied",
+      "applied_at": "2026-07-17T04:07:57.326Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Looking for a role where design and engineering meet. This seems like exactly that."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I rebuilt our design system from scratch, cutting new-feature UI work by roughly a third. The hard part was migration, not the components."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4.5k"
+        }
+      ]
+    },
+    {
+      "id": "cand_105",
+      "name": "Anton Sharma",
+      "email": "anton.sharma@iki.fi",
+      "phone": "+358 40 3081924",
+      "stage": "applied",
+      "applied_at": "2026-07-27T12:04:40.644Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "The tech stack matches my experience and Pasila is close to where I live."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I designed and coded my wedding website. Small, but every detail is mine."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4600€"
+        }
+      ]
+    },
+    {
+      "id": "cand_106",
+      "name": "Aino Laitinen",
+      "email": "aino.laitinen@outlook.com",
+      "phone": "+358 40 5686723",
+      "stage": "applied",
+      "applied_at": "2026-06-20T13:21:16.850Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "The tech stack matches my experience and Pasila is close to where I live."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A dashboard for a logistics client. 40+ screens, I did both the Figma work and the React implementation."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": ""
+        }
+      ]
+    },
+    {
+      "id": "cand_107",
+      "name": "Konsta Koskinen",
+      "email": "konsta.koskinen@outlook.com",
+      "phone": "+358-40-5594463",
+      "stage": "applied",
+      "applied_at": "2026-06-27T16:04:49.659Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Interested."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "My proudest work is an accessibility overhaul of a public sector service — WCAG AA across 60 views."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "5 000 euros"
+        }
+      ]
+    },
+    {
+      "id": "cand_108",
+      "name": "Leo Salo",
+      "email": "leo.salo@outlook.com",
+      "phone": null,
+      "stage": "in_review",
+      "applied_at": "2026-08-12T12:03:19.895Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "A former colleague recommended your team very highly."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "See my portfolio."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "5 000 euros"
+        }
+      ]
+    },
+    {
+      "id": "cand_109",
+      "name": "Marek Khan",
+      "email": "marek.khan@proton.me",
+      "phone": "+358 40 6426577",
+      "stage": "applied",
+      "applied_at": "2026-08-16T12:35:07.623Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I enjoy owning features end to end and your posting emphasises exactly that kind of ownership."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I rebuilt our design system from scratch, cutting new-feature UI work by roughly a third. The hard part was migration, not the components."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "negotiable"
+        }
+      ]
+    },
+    {
+      "id": "cand_110",
+      "name": "Aada Virtanen",
+      "email": "aada.virtanen@proton.me",
+      "phone": "+358 40 6291206",
+      "stage": "in_review",
+      "applied_at": "2026-08-05T16:15:32.413Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I want to work on a product with real users instead of agency projects."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I built an internal tool that our support team still uses daily, three years later."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "My current salary is 4300 and I expect a raise."
+        }
+      ]
+    },
+    {
+      "id": "cand_111",
+      "name": "Emma Wang",
+      "email": "emma.wang@gmail.com",
+      "phone": "0404311528",
+      "stage": "applied",
+      "applied_at": "2026-06-21T22:11:01.234Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "The tech stack matches my experience and Pasila is close to where I live."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "Led the frontend of a booking platform rewrite from AngularJS to React. Shipped incrementally with zero downtime, which required a strangler-pattern setup I designed."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": ""
+        }
+      ]
+    },
+    {
+      "id": "cand_112",
+      "name": "Konsta Korhonen",
+      "email": "konsta.korhonen@proton.me",
+      "phone": "+358 40 2181158",
+      "stage": "applied",
+      "applied_at": "2026-08-03T06:21:13.576Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I have followed your company for a while and the mission of making recruitment more human really resonates with me."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A data-heavy admin interface where I introduced virtualised tables and cut load times from 6s to under 1s."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "negotiable"
+        }
+      ]
+    },
+    {
+      "id": "cand_113",
+      "name": "Arttu Lehtonen",
+      "email": "arttu.lehtonen@iki.fi",
+      "phone": "0407170162",
+      "stage": "offer",
+      "applied_at": "2026-08-13T08:30:09.076Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Interested."
+        },
+        {
+          "questionId": "q_project",
+          "answer": ""
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_114",
+      "name": "Yusuf Mäkinen",
+      "email": "yusuf.makinen@gmail.com",
+      "phone": "0406541593",
+      "stage": "applied",
+      "applied_at": "2026-08-15T05:59:31.472Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "The tech stack matches my experience and Pasila is close to where I live."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "Led the frontend of a booking platform rewrite from AngularJS to React. Shipped incrementally with zero downtime, which required a strangler-pattern setup I designed."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "negotiable"
+        }
+      ]
+    },
+    {
+      "id": "cand_115",
+      "name": "Marta Savolainen",
+      "email": "marta.savolainen@iki.fi",
+      "phone": "+358 40 1430813",
+      "stage": "applied",
+      "applied_at": "2026-07-22T00:18:01.025Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I have followed your company for a while and the mission of making recruitment more human really resonates with me."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I prototyped an AI-assisted form builder in a hackathon; it later shipped as a real feature."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4.5k"
+        }
+      ]
+    },
+    {
+      "id": "cand_116",
+      "name": "Kasper Kowalska",
+      "email": "kasper.kowalska@iki.fi",
+      "phone": "0402444911",
+      "stage": "applied",
+      "applied_at": "2026-08-15T22:28:58.659Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "The tech stack matches my experience and Pasila is close to where I live."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "See my portfolio."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4.5k"
+        }
+      ]
+    },
+    {
+      "id": "cand_117",
+      "name": "Milla Koskinen",
+      "email": "milla.koskinen@hotmail.com",
+      "phone": "0408660297",
+      "stage": "applied",
+      "applied_at": "2026-07-18T01:29:25.662Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Interested."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I designed and coded my wedding website. Small, but every detail is mine."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4.5k"
+        }
+      ]
+    },
+    {
+      "id": "cand_118",
+      "name": "Marta Novák",
+      "email": "marta.novák@proton.me",
+      "phone": "0401725968",
+      "stage": "applied",
+      "applied_at": "2026-06-18T14:59:24.184Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Honestly, I am mostly interested in working with AI tooling in a real product context. The role description matched."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "See my portfolio."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4500 €/month"
+        }
+      ]
+    },
+    {
+      "id": "cand_119",
+      "name": "Anni Kinnunen",
+      "email": "anni.kinnunen@proton.me",
+      "phone": null,
+      "stage": "in_review",
+      "applied_at": "2026-06-19T08:35:38.501Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I want to work on a product with real users instead of agency projects."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A dashboard for a logistics client. 40+ screens, I did both the Figma work and the React implementation."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": ""
+        }
+      ]
+    },
+    {
+      "id": "cand_120",
+      "name": "Ronja Niemi",
+      "email": "ronja.niemi@hotmail.com",
+      "phone": "0407404509",
+      "stage": "applied",
+      "applied_at": "2026-07-27T04:30:00.248Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": ""
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A React component library used by four product teams. I owned API design, docs and versioning."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "negotiable"
+        }
+      ]
+    },
+    {
+      "id": "cand_121",
+      "name": "Marek Korhonen",
+      "email": "marek.korhonen@outlook.com",
+      "phone": "+358-41-3698191",
+      "stage": "in_review",
+      "applied_at": "2026-07-12T09:50:42.361Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": ""
+        },
+        {
+          "questionId": "q_project",
+          "answer": ""
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_122",
+      "name": "Niko Korhonen",
+      "email": "niko.korhonen@proton.me",
+      "phone": "+358 40 1468258",
+      "stage": "applied",
+      "applied_at": "2026-07-06T15:07:04.059Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": ""
+        },
+        {
+          "questionId": "q_project",
+          "answer": "My proudest work is an accessibility overhaul of a public sector service — WCAG AA across 60 views."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_123",
+      "name": "Daniel Rantanen",
+      "email": "daniel.rantanen@hotmail.com",
+      "phone": "+358 40 7866480",
+      "stage": "offer",
+      "applied_at": "2026-07-27T01:34:36.686Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Honestly, I am mostly interested in working with AI tooling in a real product context. The role description matched."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I built an internal tool that our support team still uses daily, three years later."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_124",
+      "name": "Minea Lahtinen",
+      "email": "minea.lahtinen@outlook.com",
+      "phone": "+358 40 4897231",
+      "stage": "applied",
+      "applied_at": "2026-08-10T12:01:04.674Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Honestly, I am mostly interested in working with AI tooling in a real product context. The role description matched."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A React component library used by four product teams. I owned API design, docs and versioning."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "negotiable"
+        }
+      ]
+    },
+    {
+      "id": "cand_125",
+      "name": "Julia Kowalska",
+      "email": "julia.kowalska@proton.me",
+      "phone": "+358-43-8406620",
+      "stage": "applied",
+      "applied_at": "2026-06-23T21:23:37.817Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "After five years of consulting I want to go deep on one product. Your component library work sounds like the right challenge — I have opinions about design tokens and I would love to put them to use somewhere they compound over time."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I designed and coded my wedding website. Small, but every detail is mine."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4500 €/month"
+        }
+      ]
+    },
+    {
+      "id": "cand_126",
+      "name": "Helmi Mattila",
+      "email": "helmi.mattila@gmail.com",
+      "phone": "0409592218",
+      "stage": "in_review",
+      "applied_at": "2026-07-08T15:30:02.368Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Honestly, I am mostly interested in working with AI tooling in a real product context. The role description matched."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "Led the frontend of a booking platform rewrite from AngularJS to React. Shipped incrementally with zero downtime, which required a strangler-pattern setup I designed."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "5 000 euros"
+        }
+      ]
+    },
+    {
+      "id": "cand_127",
+      "name": "Igor Kowalska",
+      "email": null,
+      "phone": "0402049050",
+      "stage": "applied",
+      "applied_at": "2026-07-11T09:00:39.758Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": ""
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A dashboard for a logistics client. 40+ screens, I did both the Figma work and the React implementation."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4600€"
+        }
+      ]
+    },
+    {
+      "id": "cand_128",
+      "name": "Samuel Rantanen",
+      "email": "samuel.rantanen@iki.fi",
+      "phone": "0402964643",
+      "stage": "applied",
+      "applied_at": "2026-06-24T19:29:53.812Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I enjoy owning features end to end and your posting emphasises exactly that kind of ownership."
+        },
+        {
+          "questionId": "q_project",
+          "answer": ""
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Around 55k per year"
+        }
+      ]
+    },
+    {
+      "id": "cand_129",
+      "name": "Helmi Virtanen",
+      "email": "helmi.virtanen@iki.fi",
+      "phone": "0409160026",
+      "stage": "in_review",
+      "applied_at": "2026-08-13T15:59:04.216Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "After five years of consulting I want to go deep on one product. Your component library work sounds like the right challenge — I have opinions about design tokens and I would love to put them to use somewhere they compound over time."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A React component library used by four product teams. I owned API design, docs and versioning."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4600€"
+        }
+      ]
+    },
+    {
+      "id": "cand_130",
+      "name": "Ronja Wang",
+      "email": "ronja.wang@iki.fi",
+      "phone": "0404659426",
+      "stage": "in_review",
+      "applied_at": "2026-07-13T19:58:48.656Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Interested."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A data-heavy admin interface where I introduced virtualised tables and cut load times from 6s to under 1s."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4500 €/month"
+        }
+      ]
+    },
+    {
+      "id": "cand_131",
+      "name": "Aada Jokinen",
+      "email": "aada.jokinen@outlook.com",
+      "phone": "+358-47-3705924",
+      "stage": "applied",
+      "applied_at": "2026-07-28T17:23:36.346Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I want to work on a product with real users instead of agency projects."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I designed and coded my wedding website. Small, but every detail is mine."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "My current salary is 4300 and I expect a raise."
+        }
+      ]
+    },
+    {
+      "id": "cand_132",
+      "name": "Samuel Niemi",
+      "email": "samuel.niemi@proton.me",
+      "phone": "0408895743",
+      "stage": "applied",
+      "applied_at": "2026-07-26T21:30:07.477Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I enjoy owning features end to end and your posting emphasises exactly that kind of ownership."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I rebuilt our design system from scratch, cutting new-feature UI work by roughly a third. The hard part was migration, not the components."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4.5k"
+        }
+      ]
+    },
+    {
+      "id": "cand_133",
+      "name": "Elias Heinonen",
+      "email": null,
+      "phone": null,
+      "stage": "applied",
+      "applied_at": "2026-08-04T03:08:25.446Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Honestly, I am mostly interested in working with AI tooling in a real product context. The role description matched."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I designed and coded my wedding website. Small, but every detail is mine."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "negotiable"
+        }
+      ]
+    },
+    {
+      "id": "cand_134",
+      "name": "Joona Tuominen",
+      "email": "joona.tuominen@hotmail.com",
+      "phone": "+358 40 2836079",
+      "stage": "applied",
+      "applied_at": "2026-07-20T12:52:16.800Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "A former colleague recommended your team very highly."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A data-heavy admin interface where I introduced virtualised tables and cut load times from 6s to under 1s."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": ""
+        }
+      ]
+    },
+    {
+      "id": "cand_135",
+      "name": "Alisa Novák",
+      "email": "alisa.novák@hotmail.com",
+      "phone": "+358 40 5059280",
+      "stage": "in_review",
+      "applied_at": "2026-08-05T04:18:24.554Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": ""
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A dashboard for a logistics client. 40+ screens, I did both the Figma work and the React implementation."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4500 €/month"
+        }
+      ]
+    },
+    {
+      "id": "cand_136",
+      "name": "Lauri Lehtonen",
+      "email": "lauri.lehtonen@hotmail.com",
+      "phone": "0401242471",
+      "stage": "applied",
+      "applied_at": "2026-07-09T02:34:23.231Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "Honestly, I am mostly interested in working with AI tooling in a real product context. The role description matched."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I rebuilt our design system from scratch, cutting new-feature UI work by roughly a third. The hard part was migration, not the components."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_137",
+      "name": "Väinö Heinonen",
+      "email": "vaino.heinonen@hotmail.com",
+      "phone": "+358 40 3839349",
+      "stage": "applied",
+      "applied_at": "2026-07-07T08:07:07.082Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I have followed your company for a while and the mission of making recruitment more human really resonates with me."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "See my portfolio."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "negotiable"
+        }
+      ]
+    },
+    {
+      "id": "cand_138",
+      "name": "Niko Turunen",
+      "email": "niko.turunen@hotmail.com",
+      "phone": "+358 40 3039902",
+      "stage": "offer",
+      "applied_at": "2026-07-17T21:04:14.815Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I have followed your company for a while and the mission of making recruitment more human really resonates with me."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I built an internal tool that our support team still uses daily, three years later."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_139",
+      "name": "Elias Niemi",
+      "email": "elias.niemi@hotmail.com",
+      "phone": "+358 40 4273772",
+      "stage": "in_review",
+      "applied_at": "2026-08-08T17:25:38.602Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "The tech stack matches my experience and Pasila is close to where I live."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "My proudest work is an accessibility overhaul of a public sector service — WCAG AA across 60 views."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_140",
+      "name": "Hanna Laitinen",
+      "email": "hanna.laitinen@gmail.com",
+      "phone": null,
+      "stage": "applied",
+      "applied_at": "2026-07-31T23:48:07.882Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I want to work on a product with real users instead of agency projects."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A React component library used by four product teams. I owned API design, docs and versioning."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "My current salary is 4300 and I expect a raise."
+        }
+      ]
+    },
+    {
+      "id": "cand_141",
+      "name": "Juho Mäkinen",
+      "email": null,
+      "phone": "+358-40-3114558",
+      "stage": "applied",
+      "applied_at": "2026-07-03T17:50:24.365Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "After five years of consulting I want to go deep on one product. Your component library work sounds like the right challenge — I have opinions about design tokens and I would love to put them to use somewhere they compound over time."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I designed and coded my wedding website. Small, but every detail is mine."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4.5k"
+        }
+      ]
+    },
+    {
+      "id": "cand_142",
+      "name": "Ronja Lahtinen",
+      "email": "ronja.lahtinen@hotmail.com",
+      "phone": "0403352563",
+      "stage": "applied",
+      "applied_at": "2026-08-05T05:52:53.210Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "After five years of consulting I want to go deep on one product. Your component library work sounds like the right challenge — I have opinions about design tokens and I would love to put them to use somewhere they compound over time."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "See my portfolio."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "60 000 EUR annually"
+        }
+      ]
+    },
+    {
+      "id": "cand_143",
+      "name": "Elias Heinonen",
+      "email": "elias.heinonen@outlook.com",
+      "phone": null,
+      "stage": "applied",
+      "applied_at": "2026-07-20T03:56:26.016Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I am relocating to Helsinki this autumn and searching for a product company with a strong design culture."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A React component library used by four product teams. I owned API design, docs and versioning."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_144",
+      "name": "Priya Kowalska",
+      "email": "priya.kowalska@iki.fi",
+      "phone": "0404371859",
+      "stage": "applied",
+      "applied_at": "2026-06-26T12:57:38.474Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I am relocating to Helsinki this autumn and searching for a product company with a strong design culture."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I built an internal tool that our support team still uses daily, three years later."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4600€"
+        }
+      ]
+    },
+    {
+      "id": "cand_145",
+      "name": "Leo Heinonen",
+      "email": "leo.heinonen@iki.fi",
+      "phone": "+358-41-9637272",
+      "stage": "applied",
+      "applied_at": "2026-08-04T00:46:24.994Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I enjoy owning features end to end and your posting emphasises exactly that kind of ownership."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "A data-heavy admin interface where I introduced virtualised tables and cut load times from 6s to under 1s."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_146",
+      "name": "Ingrid Kowalska",
+      "email": "ingrid.kowalska@proton.me",
+      "phone": null,
+      "stage": "in_review",
+      "applied_at": "2026-07-14T18:42:25.328Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "A former colleague recommended your team very highly."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I built an internal tool that our support team still uses daily, three years later."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "Open to discussion, equity matters to me"
+        }
+      ]
+    },
+    {
+      "id": "cand_147",
+      "name": "Igor Salonen",
+      "email": "igor.salonen@outlook.com",
+      "phone": "+358 40 7667640",
+      "stage": "applied",
+      "applied_at": "2026-08-15T16:16:43.472Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "A former colleague recommended your team very highly."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I rebuilt our design system from scratch, cutting new-feature UI work by roughly a third. The hard part was migration, not the components."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "60 000 EUR annually"
+        }
+      ]
+    },
+    {
+      "id": "cand_148",
+      "name": "Konsta Rantanen",
+      "email": "konsta.rantanen@iki.fi",
+      "phone": "+358-40-2763434",
+      "stage": "applied",
+      "applied_at": "2026-08-02T21:47:10.739Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I want to work on a product with real users instead of agency projects."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "Led the frontend of a booking platform rewrite from AngularJS to React. Shipped incrementally with zero downtime, which required a strangler-pattern setup I designed."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "4.5k"
+        }
+      ]
+    },
+    {
+      "id": "cand_149",
+      "name": "Onni Rantanen",
+      "email": "onni.rantanen@proton.me",
+      "phone": "+358-44-5758670",
+      "stage": "applied",
+      "applied_at": "2026-07-07T18:23:52.625Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "I want to work on a product with real users instead of agency projects."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "See my portfolio."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": "5 000 euros"
+        }
+      ]
+    },
+    {
+      "id": "cand_150",
+      "name": "Petteri Salo",
+      "email": "petteri.salo@iki.fi",
+      "phone": "0408206711",
+      "stage": "applied",
+      "applied_at": "2026-06-23T13:39:01.217Z",
+      "form_answers": [
+        {
+          "questionId": "q_motivation",
+          "answer": "A former colleague recommended your team very highly."
+        },
+        {
+          "questionId": "q_project",
+          "answer": "I rebuilt our design system from scratch, cutting new-feature UI work by roughly a third. The hard part was migration, not the components."
+        },
+        {
+          "questionId": "q_salary",
+          "answer": ""
+        }
+      ]
+    }
+  ]
+}
